@@ -1,0 +1,56 @@
+﻿/* ============================================================
+   Nero Alfaro - design tokens
+   Tailwind v4 @theme mapping + :root custom properties.
+   Imported first (after tailwindcss) so every other file can
+   use both utilities (bg-midnight, text-gold, font-display...)
+   and the tokens (--color-*, --font-display, --font-body).
+   ============================================================ */
+@theme {
+  --color-midnight: #101B32;
+  --color-navy: #172744;
+  --color-royal: #315D91;
+  --color-sky: #A8C9E8;
+  --color-gold: #D6B777;
+  --color-gold-deep: #B8944E;
+  --color-ivory: #F3EEDF;
+  --color-mist: #E8EDF4;
+  --font-display: "Cinzel", "Times New Roman", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Non-Tailwind tokens only. Colors and fonts live in @theme above
+   (--color-*, --font-display, --font-body) - single source, no duplicates. */
+:root {
+  --ink-soft: rgba(232, 237, 244, 0.72);
+  --ink-faint: rgba(232, 237, 244, 0.52);
+  --body-on-dark: rgba(232, 237, 244, 0.82);
+  --body-on-light: rgba(16, 27, 50, 0.78);
+  --muted-on-light: rgba(16, 27, 50, 0.62);
+
+  --line-dark: rgba(214, 183, 119, 0.28);
+  --line-soft-dark: rgba(168, 201, 232, 0.18);
+  --line-light: rgba(49, 93, 145, 0.22);
+
+  --surface-dark: var(--color-midnight);
+  --surface-dark-2: var(--color-navy);
+  --surface-light: var(--color-ivory);
+  --surface-light-2: var(--color-mist);
+  --card-dark: rgba(23, 39, 68, 0.72);
+  --card-light: #FFFFFF;
+
+  --container: 1180px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(72px, 9vw, 124px);
+  --header-h: 68px;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-deep: 0 24px 60px rgba(4, 10, 24, 0.42);
+  --shadow-lift: 0 18px 44px rgba(4, 10, 24, 0.28);
+  --shadow-soft: 0 10px 30px rgba(16, 27, 50, 0.10);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 320ms;
+}
+
+

@@ -1,0 +1,12 @@
+﻿/* ============================================================
+   Nero Alfaro - main stylesheet (Tailwind CSS v4 entry)
+   Order matters: tokens (@theme) first, responsive last.
+   ============================================================ */
+/* Tailwind utilities (spacing, flex, grid, responsive) are available to templates via @theme tokens in variables.css */
+@import "tailwindcss";
+@import "./variables.css";
+@import "./typography.css";
+@import "./components.css";
+@import "./sections.css";
+@import "./animations.css";
+@import "./responsive.css";

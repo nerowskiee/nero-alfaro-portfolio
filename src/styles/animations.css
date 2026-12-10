@@ -1,0 +1,30 @@
+﻿/* Nero Alfaro - keyframes & scroll-reveal animation. */
+
+@keyframes scrollHintPulse {
+  0%, 100% { transform: scaleY(0.45); opacity: 0.45; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+/* ---------- Scroll reveal (class .visible toggled by JS) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 700ms var(--ease), transform 700ms var(--ease);
+  will-change: opacity, transform;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+/* Failsafe: content fades in even if JS never adds .visible (opacity only, hover transforms unaffected) */
+.reveal { animation: revealFailsafe 600ms ease 3500ms forwards; }
+@keyframes revealFailsafe { to { opacity: 1; } }
+/* Gentle stagger for grouped siblings */
+
+.cards-3 > .reveal:nth-child(2),
+.gallery > .reveal:nth-child(2),
+.roadmap > .reveal:nth-child(2) { transition-delay: 90ms; }
+.cards-3 > .reveal:nth-child(3),
+.gallery > .reveal:nth-child(3),
+.roadmap > .reveal:nth-child(3) { transition-delay: 180ms; }
+.gallery > .reveal:nth-child(4),
+.roadmap > .reveal:nth-child(4) { transition-delay: 270ms; }
+
+

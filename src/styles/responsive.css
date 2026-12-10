@@ -1,0 +1,103 @@
+﻿/* Nero Alfaro - responsive breakpoints (tablet <=1024, mobile <640) & reduced motion. */
+
+/* ---------- Responsive: tablet (640–1024) ---------- */
+@media (max-width: 1024px) {
+  .nav-link { letter-spacing: 0.08em; }
+  .cards-3 { grid-template-columns: 1fr 1fr; }
+  .contact-cards { grid-template-columns: 1fr 1fr; }
+  .roadmap { grid-template-columns: 1fr 1fr; gap: 34px 26px; }
+  .roadmap-item::after { display: none; }
+}
+
+/* ---------- Responsive: mobile (<640) ---------- */
+@media (max-width: 639px) {
+  body { font-size: 16px; }
+  :root { --header-h: 62px; }
+
+  .nav-links { display: none; }
+  #menuBtn { display: inline-flex; }
+
+  .hero { padding-top: 44px; }
+  .hero-art { justify-self: center; width: min(100%, 360px); order: -1; }
+  .scroll-hint { display: none; }
+
+  .cards-3, .contact-cards { grid-template-columns: 1fr; }
+  .roadmap { grid-template-columns: 1fr; }
+  .roadmap-item { padding-top: 40px; padding-bottom: 8px; }
+
+  .timeline { padding-left: 30px; }
+
+  .section-heading { margin-bottom: 32px; }
+  .btn { min-height: 50px; padding-inline: 22px; }
+  #backToTop { right: 14px; bottom: 14px; width: 46px; height: 46px; }
+  #lightboxImg { max-height: 72dvh; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .scroll-hint::after { animation: none; }
+  .card:hover, .btn:hover, .contact-card:hover .contact-icon { transform: none; }
+}
+
+
+/* ---------- Tablet refinements ---------- */
+@media (max-width: 1024px) {
+  .site-header .nav-links { display: none; }
+  .menu-btn, #menuBtn { display: inline-flex; }
+  .hero-inner { grid-template-columns: 1fr 1fr; }
+  .cards-3 { grid-template-columns: 1fr 1fr; }
+  .achievement-card { grid-template-columns: 1fr; }
+}
+
+/* ---------- Mobile refinements ---------- */
+@media (max-width: 639px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-ctas .btn { flex: 1 1 100%; }
+  .scroll-indicator { display: none; }
+  .about-grid,
+  .experience-grid { grid-template-columns: 1fr; }
+  .cards-3 { grid-template-columns: 1fr; }
+  .achievement-media { grid-template-columns: 1fr; }
+  .lead-quote { padding-left: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-indicator span[aria-hidden="true"] { animation: none; }
+  .ph-card:hover .ph,
+  .skill-card:hover,
+  .project-card:hover,
+  .section-closing .contact-card:hover { transform: none; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1),
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: none; }
+}
+
+
+/* No-JS: never hide reveal content */
+@media (scripting: none) {
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- Layout balance: tablet stacking ---------- */
+@media (max-width: 1024px) {
+  .experience-grid { grid-template-columns: 1fr; }
+  .gallery { grid-template-rows: 300px 210px; height: auto; }
+  .profile-summary { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Layout balance: mobile single column ---------- */
+@media (max-width: 639px) {
+  .about-grid .ph-portrait { height: auto; }
+  .profile-summary { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr; grid-template-rows: none; height: auto; }
+  .gallery .ph-card:first-child { grid-column: auto; }
+  .gallery .ph { aspect-ratio: 4 / 3; height: auto; }
+  #technology .cards-3 { grid-template-columns: 1fr; }
+}
