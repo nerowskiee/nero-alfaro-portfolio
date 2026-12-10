@@ -14,12 +14,14 @@ export function initLanguage(): void {
   function applyLang(lang: Lang): void {
     document.documentElement.lang = lang;
     const attr = lang === 'id' ? 'data-id' : 'data-en';
-    $$(`[${attr}]`).forEach((el) => {
+    /* Require both translation attributes so identity hooks like data-item-id
+       and any future single-attribute data-id usage are never overwritten. */
+    $$(`[data-en][data-id][${attr}]`).forEach((el) => {
       const val = el.getAttribute(attr);
       if (val !== null) el.textContent = val;
     });
     const ariaAttr = lang === 'id' ? 'data-id-aria' : 'data-en-aria';
-    $$(`[${ariaAttr}]`).forEach((el) => {
+    $$(`[data-en-aria][data-id-aria][${ariaAttr}]`).forEach((el) => {
       const val = el.getAttribute(ariaAttr);
       if (val !== null) el.setAttribute('aria-label', val);
     });

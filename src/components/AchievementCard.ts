@@ -2,7 +2,7 @@ import type { AchievementItem } from '../types/index.js';
 import { escapeHtml } from '../utils/helpers.js';
 
 export function achievementCard(a: AchievementItem): string {
-  return `<article class="achievement-card reveal" data-id="${escapeHtml(a.id)}">
+  return `<article class="achievement-card reveal" data-item-id="${escapeHtml(a.id)}">
     <div class="achievement-media">
       <button type="button" class="lightbox-trigger ph-card ph-certificate"
         data-caption="${escapeHtml(a.certificateLabel)}"
