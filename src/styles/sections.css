@@ -763,3 +763,6 @@
 
 /* Profile photo: show full photo, no zoom/crop */
 .profile-photo img { object-fit: contain; background: #142443; }
+
+/* Hero photo (right side) - no zoom */
+.hero-photo img { object-fit: contain; object-position: center top; background: linear-gradient(180deg, #172744, #101B32); }

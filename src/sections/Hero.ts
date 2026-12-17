@@ -9,12 +9,7 @@ export function renderHero(): string {
     <div class="hero-inner">
       <div class="hero-copy reveal">
         <p class="hero-role" data-en="${escapeHtml(profile.identity)}" data-id="${escapeHtml(profile.identityId)}">${escapeHtml(profile.identity)}</p>
-        <div class="hero-name-row">
-          <h1>${escapeHtml(profile.name)}</h1>
-          <figure class="hero-name-photo">
-            <img src="${import.meta.env.BASE_URL}images/profile/profile.jpg" alt="Nero Alfaro" width="160" height="200" loading="eager" decoding="async">
-          </figure>
-        </div>
+        <h1>${escapeHtml(profile.name)}</h1>
         <p class="hero-sub" data-en="${escapeHtml(profile.positioning)}" data-id="${escapeHtml(profile.positioningId)}">${escapeHtml(profile.positioning)}</p>
         <p class="hero-intro" data-en="Passionate about English communication, emerging technology, and creating meaningful opportunities through continuous learning." data-id="Bersemangat pada komunikasi bahasa Inggris, teknologi baru, dan menciptakan peluang bermakna melalui pembelajaran berkelanjutan.">Passionate about English communication, emerging technology, and creating meaningful opportunities through continuous learning.</p>
         <blockquote class="tagline" data-en="&quot;${escapeHtml(profile.tagline)}&quot;" data-id="&quot;${escapeHtml(profile.taglineId)}&quot;">&quot;${escapeHtml(profile.tagline)}&quot;</blockquote>
@@ -24,8 +19,8 @@ export function renderHero(): string {
         </div>
       </div>
       <div class="hero-art reveal">
-        <figure class="hero-visual">
-          <img src="${import.meta.env.BASE_URL}images/hero/hero-illustration.svg" alt="Original fantasy illustration showing a young explorer under a night sky with constellations, mountains, and golden light" data-en-aria="Original fantasy illustration showing a young explorer under a night sky with constellations, mountains, and golden light" data-id-aria="Ilustrasi fantasi orisinal yang menampilkan penjelajah muda di bawah langit malam dengan rasi bintang, pegunungan, dan cahaya emas" width="900" height="1200" loading="eager" fetchpriority="high" decoding="async">
+        <figure class="hero-visual hero-photo">
+          <img src="${import.meta.env.BASE_URL}images/profile/profile.jpg" alt="Portrait of Nero Alfaro" data-en-aria="Portrait of Nero Alfaro" data-id-aria="Foto Nero Alfaro" width="900" height="1200" loading="eager" fetchpriority="high" decoding="async">
         </figure>
         <p class="hero-caption" data-en="${escapeHtml(profile.name)} ? ${escapeHtml(profile.grade)} ? ${escapeHtml(profile.school)}" data-id="${escapeHtml(profile.name)} ? Kelas X ? ${escapeHtml(profile.school)}">${escapeHtml(profile.name)} ? ${escapeHtml(profile.grade)} ? ${escapeHtml(profile.school)}</p>
       </div>      </div>
