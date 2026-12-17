@@ -9,6 +9,7 @@ export const projects: ProjectItem[] = [
     tools: ['AI Agents'],
     placeholderLabel: 'Project placeholder. Documentation coming soon.',
     placeholderLabelId: 'Placeholder proyek. Dokumentasi menyusul.',
+    image: `${import.meta.env.BASE_URL}images/projects/ai-agent.jpg`,
   },
   {
     id: 'digital-creativity',

@@ -800,3 +800,6 @@
 .certificate-pdf { width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--line-light); border-radius: var(--radius); overflow: hidden; background: #fff; }
 .certificate-pdf iframe { width: 100%; height: 100%; border: 0; display: block; }
 .certificate-open { margin-top: 12px; }
+/* Project card image */
+.project-media { aspect-ratio: 16 / 10; overflow: hidden; background: #142443; border-bottom: 1px solid var(--line-light); }
+.project-media img { width: 100%; height: 100%; object-fit: cover; display: block; }

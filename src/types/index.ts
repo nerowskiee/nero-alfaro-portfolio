@@ -41,6 +41,7 @@ export interface ProjectItem {
   tools: string[];
   placeholderLabel: string;
   placeholderLabelId: string;
+  image?: string;
 }
 
 export interface SkillCategory {
