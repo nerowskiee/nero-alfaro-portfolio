@@ -774,3 +774,7 @@
 /* Fill full frame */
 .hero-photo img { object-fit: cover; object-position: center 18%; padding: 0; }
 .hero-photo { min-height: 520px; }
+
+/* About photo: show full image */
+.about-grid .ph-portrait { max-width: 420px; aspect-ratio: auto; }
+.about-grid .profile-photo img { width: 100%; height: auto; object-fit: contain; display: block; }
