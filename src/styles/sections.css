@@ -789,4 +789,4 @@
 
 /* Main Prambanan photo: 16:9 on top, full */
 .gallery .gallery-photo:first-child { aspect-ratio: 16 / 9; min-height: 0; }
-.gallery .gallery-photo:first-child img { width: 100%; height: 100%; object-fit: cover; object-position: 32% 45%; min-height: 0; aspect-ratio: 16 / 9; }
+.gallery .gallery-photo:first-child img { width: 100%; height: 100%; object-fit: cover; object-position: 32% 35%; min-height: 0; aspect-ratio: 16 / 9; }
