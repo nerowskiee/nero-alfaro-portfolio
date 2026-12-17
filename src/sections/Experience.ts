@@ -16,6 +16,13 @@ export function renderExperience(): string {
 
   const photos = [
     {
+      src: `${import.meta.env.BASE_URL}images/prambanan/prambanan-3.jpg`,
+      caption: 'Prambanan Temple - cultural exchange experience',
+      captionId: 'Candi Prambanan - pengalaman pertukaran budaya',
+      alt: 'Nero Alfaro at Prambanan Temple',
+      altId: 'Nero Alfaro di Candi Prambanan',
+    },
+    {
       src: `${import.meta.env.BASE_URL}images/prambanan/prambanan-1.jpg`,
       caption: 'Prambanan Temple - guiding international visitors',
       captionId: 'Candi Prambanan - memandu pengunjung internasional',
@@ -26,13 +33,6 @@ export function renderExperience(): string {
       src: `${import.meta.env.BASE_URL}images/prambanan/prambanan-2.jpg`,
       caption: 'Prambanan Temple - English communication in real situations',
       captionId: 'Candi Prambanan - komunikasi bahasa Inggris dalam situasi nyata',
-      alt: 'Nero Alfaro at Prambanan Temple',
-      altId: 'Nero Alfaro di Candi Prambanan',
-    },
-    {
-      src: `${import.meta.env.BASE_URL}images/prambanan/prambanan-3.jpg`,
-      caption: 'Prambanan Temple - cultural exchange experience',
-      captionId: 'Candi Prambanan - pengalaman pertukaran budaya',
       alt: 'Nero Alfaro at Prambanan Temple',
       altId: 'Nero Alfaro di Candi Prambanan',
     },
