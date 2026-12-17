@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Original fantasy night-sky illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#0B1630"/>
+      <stop offset="45%" stop-color="#15284A"/>
+      <stop offset="100%" stop-color="#1E3A66"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6B777" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D6B777" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0DFAF"/>
+      <stop offset="100%" stop-color="#B8944E"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF6D8"/>
+      <stop offset="100%" stop-color="#D6B777"/>
+    </radialGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="starGlow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" x="0" y="0" width="90" height="90" patternUnits="userSpaceOnUse">
+      <path d="M90 0H0V90" fill="none" stroke="#A8C9E8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- sky -->
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <rect width="900" height="1200" fill="url(#grid)"/>
+
+  <!-- ambient light -->
+  <ellipse cx="620" cy="260" rx="260" ry="220" fill="#D6B777" fill-opacity="0.08"/>
+  <ellipse cx="300" cy="820" rx="360" ry="200" fill="#7FB0E8" fill-opacity="0.07"/>
+
+  <!-- moon -->
+  <g filter="url(#softGlow)">
+    <circle cx="640" cy="250" r="86" fill="url(#moon)" fill-opacity="0.95"/>
+    <circle cx="670" cy="228" r="74" fill="#122245"/>
+  </g>
+  <circle cx="640" cy="250" r="112" fill="none" stroke="#D6B777" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="640" cy="250" r="128" fill="none" stroke="#D6B777" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- stars -->
+  <g fill="#F3EEDF">
+    <circle cx="120" cy="120" r="2.5" filter="url(#starGlow)"/>
+    <circle cx="220" cy="210" r="1.8"/>
+    <circle cx="340" cy="110" r="2.2" filter="url(#starGlow)"/>
+    <circle cx="480" cy="160" r="1.5"/>
+    <circle cx="760" cy="120" r="2"/>
+    <circle cx="820" cy="300" r="1.6"/>
+    <circle cx="150" cy="360" r="1.8"/>
+    <circle cx="420" cy="340" r="2.8" filter="url(#starGlow)"/>
+    <circle cx="540" cy="420" r="1.4"/>
+    <circle cx="250" cy="500" r="1.6"/>
+    <circle cx="800" cy="470" r="2.2" filter="url(#starGlow)"/>
+    <circle cx="100" cy="560" r="1.5"/>
+    <circle cx="700" cy="560" r="1.4"/>
+  </g>
+  <!-- sparkle crosses -->
+  <g stroke="#F0DFAF" stroke-width="1.5" stroke-linecap="round" filter="url(#starGlow)">
+    <line x1="420" y1="326" x2="420" y2="354"/><line x1="406" y1="340" x2="434" y2="340"/>
+    <line x1="800" y1="458" x2="800" y2="482"/><line x1="788" y1="470" x2="812" y2="470"/>
+    <line x1="120" y1="108" x2="120" y2="132"/><line x1="108" y1="120" x2="132" y2="120"/>
+  </g>
+
+  <!-- constellation -->
+  <g stroke="#D6B777" stroke-opacity="0.55" stroke-width="1.2" fill="none">
+    <path d="M180 430 L280 360 L390 390 L470 310 L560 360 L520 460 L390 500 Z"/>
+    <path d="M280 360 L340 280 L470 310"/>
+    <circle cx="180" cy="430" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="280" cy="360" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="390" cy="390" r="5" fill="#F0DFAF"/>
+    <circle cx="470" cy="310" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="560" cy="360" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="520" cy="460" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="390" cy="500" r="4" fill="#D6B777" fill-opacity="0.9"/>
+    <circle cx="340" cy="280" r="3.5" fill="#D6B777" fill-opacity="0.9"/>
+  </g>
+
+  <!-- distant mountains -->
+  <path d="M0 760 L120 620 L240 700 L390 560 L520 680 L680 540 L820 650 L900 600 L900 1200 L0 1200 Z" fill="#142443" fill-opacity="0.9"/>
+  <path d="M0 840 L100 730 L220 800 L360 660 L500 760 L660 640 L800 740 L900 700 L900 1200 L0 1200 Z" fill="#101E38"/>
+
+  <!-- foreground hills -->
+  <path d="M0 940 C120 900 220 920 340 860 C460 800 560 840 680 800 C780 770 840 800 900 780 L900 1200 L0 1200 Z" fill="#0D182D"/>
+
+  <!-- golden path / river light -->
+  <path d="M450 1200 C470 1040 430 940 470 860 C510 780 470 700 500 620" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.55"/>
+  <path d="M450 1200 C470 1040 430 940 470 860 C510 780 470 700 500 620" fill="none" stroke="#F0DFAF" stroke-width="8" stroke-opacity="0.08" filter="url(#softGlow)"/>
+
+  <!-- small explorer silhouette -->
+  <g transform="translate(470 760)" fill="#0B1326">
+    <ellipse cx="30" cy="168" rx="70" ry="14" fill="#D6B777" fill-opacity="0.12"/>
+    <path d="M30 20 C18 20 10 32 10 48 C10 64 18 74 30 76 C42 74 50 64 50 48 C50 32 42 20 30 20 Z"/>
+    <path d="M18 70 L8 150 L24 150 L32 105 L40 150 L56 150 L44 70 Z"/>
+    <path d="M18 72 L-8 118 L4 126 L30 88 L56 126 L68 118 L44 72 Z"/>
+    <path d="M64 40 L110 170" stroke="#D6B777" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="110" cy="36" r="8" fill="none" stroke="#D6B777" stroke-width="2"/>
+    <path d="M110 44 L110 170" stroke="#D6B777" stroke-width="2"/>
+  </g>
+
+  <!-- floating runes / sparkles near traveler -->
+  <g fill="#D6B777" filter="url(#starGlow)">
+    <circle cx="610" cy="700" r="3"/><circle cx="350" cy="730" r="2.5"/><circle cx="560" cy="640" r="2"/>
+  </g>
+
+  <!-- frame / ornamental corners -->
+  <g stroke="#D6B777" stroke-opacity="0.75" stroke-width="1.5" fill="none">
+    <rect x="44" y="44" width="812" height="1112" rx="2"/>
+    <rect x="60" y="60" width="780" height="1080" rx="2" stroke-opacity="0.25"/>
+    <!-- corners -->
+    <path d="M44 120 L44 44 L120 44" stroke-width="2.5"/>
+    <path d="M780 44 L856 44 L856 120" stroke-width="2.5"/>
+    <path d="M44 1080 L44 1156 L120 1156" stroke-width="2.5"/>
+    <path d="M780 1156 L856 1156 L856 1080" stroke-width="2.5"/>
+    <!-- small diamond accents -->
+    <path d="M450 44 L460 60 L450 76 L440 60 Z" fill="#D6B777" fill-opacity="0.8"/>
+    <path d="M450 1124 L460 1140 L450 1156 L440 1140 Z" fill="#D6B777" fill-opacity="0.8"/>
+  </g>
+
+  <!-- caption text -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F3EEDF" text-anchor="middle">
+    <text x="450" y="1035" font-size="18" letter-spacing="10" fill-opacity="0.7">BEYOND BORDERS</text>
+    <text x="450" y="1092" font-size="44" letter-spacing="6" fill="#F0DFAF">NERO ALFARO</text>
+    <text x="450" y="1128" font-size="14" letter-spacing="6" fill-opacity="0.65">GLOBAL-MINDED YOUNG ACHIEVER</text>
+  </g>
+</svg>

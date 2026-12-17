@@ -19,13 +19,11 @@ export function renderHero(): string {
         </div>
       </div>
       <div class="hero-art reveal">
-        <div class="ph" role="img" aria-label="Placeholder for an original character illustration of a young explorer and scholar in a navy and gold fantasy setting" data-en-aria="Placeholder for an original character illustration of a young explorer and scholar in a navy and gold fantasy setting" data-id-aria="Placeholder untuk ilustrasi karakter orisinal penjelajah muda dan sarjana dalam latar fantasi biru tua dan emas">
-          <div class="ph-frame">
-            <span class="ph-label" data-en="Character illustration. Replace with the original asset (/images/hero/hero-character.jpg)." data-id="Ilustrasi karakter. Ganti dengan aset asli (/images/hero/hero-character.jpg).">Character illustration. Replace with the original asset (/images/hero/hero-character.jpg).</span>
-          </div>
-        </div>
-        <p class="hero-caption" data-en="${escapeHtml(profile.name)} · ${escapeHtml(profile.grade)} · ${escapeHtml(profile.school)}" data-id="${escapeHtml(profile.name)} · Kelas X · ${escapeHtml(profile.school)}">${escapeHtml(profile.name)} · ${escapeHtml(profile.grade)} · ${escapeHtml(profile.school)}</p>
-      </div>
+        <figure class="hero-visual">
+          <img src="${import.meta.env.BASE_URL}images/hero/hero-illustration.svg" alt="Original fantasy illustration showing a young explorer under a night sky with constellations, mountains, and golden light" data-en-aria="Original fantasy illustration showing a young explorer under a night sky with constellations, mountains, and golden light" data-id-aria="Ilustrasi fantasi orisinal yang menampilkan penjelajah muda di bawah langit malam dengan rasi bintang, pegunungan, dan cahaya emas" width="900" height="1200" loading="eager" fetchpriority="high" decoding="async">
+        </figure>
+        <p class="hero-caption" data-en="${escapeHtml(profile.name)} ? ${escapeHtml(profile.grade)} ? ${escapeHtml(profile.school)}" data-id="${escapeHtml(profile.name)} ? Kelas X ? ${escapeHtml(profile.school)}">${escapeHtml(profile.name)} ? ${escapeHtml(profile.grade)} ? ${escapeHtml(profile.school)}</p>
+      </div>      </div>
     </div>
     <a class="scroll-indicator" href="#about" aria-label="Scroll to About section" data-en-aria="Scroll to About section" data-id-aria="Gulir ke bagian Tentang"><span aria-hidden="true"></span><span data-en="Scroll" data-id="Gulir">Scroll</span></a>
   </section>`;
