@@ -770,3 +770,7 @@
 /* Hero photo backdrop */
 .hero-photo { background: radial-gradient(ellipse at 50% 20%, rgba(214,183,119,0.18), transparent 55%), linear-gradient(180deg, #1D3358 0%, #101B32 100%); border: 1px solid rgba(214,183,119,0.28); }
 .hero-photo img { object-fit: contain; object-position: center bottom; padding: 10px 10px 0; }
+
+/* Fill full frame */
+.hero-photo img { object-fit: cover; object-position: center 18%; padding: 0; }
+.hero-photo { min-height: 520px; }
