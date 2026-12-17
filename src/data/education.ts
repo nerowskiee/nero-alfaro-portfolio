@@ -15,7 +15,7 @@ export const education: EducationItem[] = [
   },
   {
     id: 'gamma-english-course',
-    institution: 'Gamma English Course',
+    institution: 'gama english course',
     detail: 'English learning and TOEFL preparation.',
     detailId: 'Pembelajaran bahasa Inggris dan persiapan TOEFL.',
   },
