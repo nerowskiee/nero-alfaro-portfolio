@@ -19,6 +19,7 @@ export const projects: ProjectItem[] = [
     tools: ['Canva', 'CapCut'],
     placeholderLabel: 'Project placeholder. Documentation coming soon.',
     placeholderLabelId: 'Placeholder proyek. Dokumentasi menyusul.',
+    image: `${import.meta.env.BASE_URL}images/projects/digital-creativity.jpg`,
   },
   {
     id: 'ai-workflow-exploration',
@@ -28,6 +29,7 @@ export const projects: ProjectItem[] = [
     tools: ['AI Workflows'],
     placeholderLabel: 'Project placeholder. Documentation coming soon.',
     placeholderLabelId: 'Placeholder proyek. Dokumentasi menyusul.',
+    image: `${import.meta.env.BASE_URL}images/projects/ai-workflow.jpg`,
   },
   {
     id: 'computer-technology',
@@ -37,5 +39,6 @@ export const projects: ProjectItem[] = [
     tools: ['Computer Skills'],
     placeholderLabel: 'Project placeholder. Documentation coming soon.',
     placeholderLabelId: 'Placeholder proyek. Dokumentasi menyusul.',
+    image: `${import.meta.env.BASE_URL}images/projects/computer-technology.jpg`,
   },
 ];
