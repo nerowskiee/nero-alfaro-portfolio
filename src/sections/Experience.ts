@@ -29,6 +29,13 @@ export function renderExperience(): string {
       alt: 'Nero Alfaro at Prambanan Temple',
       altId: 'Nero Alfaro di Candi Prambanan',
     },
+    {
+      src: `${import.meta.env.BASE_URL}images/prambanan/prambanan-3.jpg`,
+      caption: 'Prambanan Temple - cultural exchange experience',
+      captionId: 'Candi Prambanan - pengalaman pertukaran budaya',
+      alt: 'Nero Alfaro at Prambanan Temple',
+      altId: 'Nero Alfaro di Candi Prambanan',
+    },
   ];
 
   const gallery = photos
