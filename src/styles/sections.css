@@ -778,3 +778,11 @@
 /* About photo: fill frame */
 .about-grid .ph-portrait { max-width: 420px; aspect-ratio: 4 / 5; }
 .about-grid .profile-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+
+/* Gallery real photos */
+.gallery-photo { padding: 0; border: 1px solid var(--line-light); border-radius: var(--radius-sm); overflow: hidden; background: #142443; cursor: pointer; }
+.gallery-photo img { width: 100%; height: 100%; min-height: 180px; object-fit: cover; display: block; transition: transform var(--dur) var(--ease); }
+.gallery-photo:hover img { transform: scale(1.02); }
+.gallery .gallery-photo:first-child { min-height: 280px; }
+.gallery .gallery-photo:first-child img { min-height: 280px; }
+.gallery .gallery-photo:first-child { grid-column: 1 / -1; }
