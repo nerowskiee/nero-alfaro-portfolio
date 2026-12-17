@@ -9,7 +9,12 @@ export function renderHero(): string {
     <div class="hero-inner">
       <div class="hero-copy reveal">
         <p class="hero-role" data-en="${escapeHtml(profile.identity)}" data-id="${escapeHtml(profile.identityId)}">${escapeHtml(profile.identity)}</p>
-        <h1>${escapeHtml(profile.name)}</h1>
+        <div class="hero-name-row">
+          <h1>${escapeHtml(profile.name)}</h1>
+          <figure class="hero-name-photo">
+            <img src="${import.meta.env.BASE_URL}images/profile/profile.jpg" alt="Nero Alfaro" width="160" height="200" loading="eager" decoding="async">
+          </figure>
+        </div>
         <p class="hero-sub" data-en="${escapeHtml(profile.positioning)}" data-id="${escapeHtml(profile.positioningId)}">${escapeHtml(profile.positioning)}</p>
         <p class="hero-intro" data-en="Passionate about English communication, emerging technology, and creating meaningful opportunities through continuous learning." data-id="Bersemangat pada komunikasi bahasa Inggris, teknologi baru, dan menciptakan peluang bermakna melalui pembelajaran berkelanjutan.">Passionate about English communication, emerging technology, and creating meaningful opportunities through continuous learning.</p>
         <blockquote class="tagline" data-en="&quot;${escapeHtml(profile.tagline)}&quot;" data-id="&quot;${escapeHtml(profile.taglineId)}&quot;">&quot;${escapeHtml(profile.tagline)}&quot;</blockquote>
