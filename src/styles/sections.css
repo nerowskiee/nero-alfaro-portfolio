@@ -786,3 +786,6 @@
 .gallery .gallery-photo:first-child { min-height: 280px; }
 .gallery .gallery-photo:first-child img { min-height: 280px; }
 .gallery .gallery-photo:first-child { grid-column: 1 / -1; }
+
+/* Prambanan photo 3 rotated to fill */
+.gallery .gallery-photo:nth-child(3) img { transform: rotate(-90deg) scale(1.65); transform-origin: center center; }
