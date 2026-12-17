@@ -766,3 +766,7 @@
 
 /* Hero photo (right side) - no zoom */
 .hero-photo img { object-fit: contain; object-position: center top; background: linear-gradient(180deg, #172744, #101B32); }
+
+/* Hero photo backdrop */
+.hero-photo { background: radial-gradient(ellipse at 50% 20%, rgba(214,183,119,0.18), transparent 55%), linear-gradient(180deg, #1D3358 0%, #101B32 100%); border: 1px solid rgba(214,183,119,0.28); }
+.hero-photo img { object-fit: contain; object-position: center bottom; padding: 10px 10px 0; }
