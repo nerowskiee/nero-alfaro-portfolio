@@ -12,11 +12,9 @@ export function renderAbout(): string {
     <div class="container">
       ${sectionHeading({ num: '02', title: 'Driven by Curiosity, Connected by Communication.', titleId: 'Didorong oleh Rasa Ingin Tahu, Terhubung melalui Komunikasi.' })}
       <div class="about-grid">
-        <div class="ph ph-portrait reveal" role="img" aria-label="Placeholder for Nero Alfaro profile portrait" data-en-aria="Placeholder for Nero Alfaro profile portrait" data-id-aria="Placeholder untuk foto profil Nero Alfaro">
-          <div class="ph-frame">
-            <span class="ph-label" data-en="Profile portrait. Replace with the original photo (/images/profile/profile.jpg)." data-id="Foto profil. Ganti dengan foto asli (/images/profile/profile.jpg).">Profile portrait. Replace with the original photo (/images/profile/profile.jpg).</span>
-          </div>
-        </div>
+        <figure class="ph ph-portrait profile-photo reveal">
+          <img src="${import.meta.env.BASE_URL}images/profile/profile.jpg" alt="Nero Alfaro" data-en-aria="Portrait of Nero Alfaro" data-id-aria="Foto profil Nero Alfaro" width="720" height="960" loading="lazy" decoding="async">
+        </figure>
         <div class="card bio-card reveal">
 ${paragraphs}
         </div>
