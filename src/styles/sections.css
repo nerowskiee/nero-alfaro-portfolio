@@ -334,6 +334,8 @@
   gap: clamp(24px, 4vw, 44px);
   align-items: start;
 }
+.about-grid { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); align-items: start; }
+.about-grid .ph-portrait { max-width: 340px; width: 100%; }
 .cards-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -666,10 +668,9 @@
 /* 01 Hero intro paragraph */
 .hero-intro { color: var(--body-on-dark); max-width: 52ch; margin-bottom: 18px; }
 
-/* 02 About: portrait and bio stretch to the same row height;
-   the summary becomes a full-width strip under both columns */
-.about-grid { align-items: stretch; }
-.about-grid .ph-portrait { height: 100%; }
+/* 02 About: portrait kept compact; summary strip under both columns */
+.about-grid { align-items: start; }
+.about-grid .ph-portrait { height: auto; max-width: 340px; width: 100%; }
 .profile-summary {
   grid-column: 1 / -1;
   display: grid;
