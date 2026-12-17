@@ -4,8 +4,8 @@ export const projects: ProjectItem[] = [
   {
     id: 'ai-agent-exploration',
     name: 'AI Agent Exploration',
-    description: 'Exploration area: creating and configuring AI agents. No documentation added yet.',
-    descriptionId: 'Area eksplorasi: membuat dan mengonfigurasi AI agent. Dokumentasi belum ditambahkan.',
+    description: 'Exploration area: creating and configuring AI agents.',
+    descriptionId: 'Area eksplorasi: membuat dan mengonfigurasi AI agent.',
     tools: ['AI Agents'],
     placeholderLabel: 'Documentation coming soon.',
     placeholderLabelId: 'Dokumentasi menyusul.',
@@ -13,8 +13,8 @@ export const projects: ProjectItem[] = [
   {
     id: 'digital-creativity',
     name: 'Digital Creativity',
-    description: 'Exploration area: designing in Canva and editing short-form video in CapCut. No documentation added yet.',
-    descriptionId: 'Area eksplorasi: mendesain di Canva dan mengedit video pendek di CapCut. Dokumentasi belum ditambahkan.',
+    description: 'Exploration area: designing in Canva and editing short-form video in CapCut.',
+    descriptionId: 'Area eksplorasi: mendesain di Canva dan mengedit video pendek di CapCut.',
     tools: ['Canva', 'CapCut'],
     placeholderLabel: 'Documentation coming soon.',
     placeholderLabelId: 'Dokumentasi menyusul.',
@@ -23,8 +23,8 @@ export const projects: ProjectItem[] = [
   {
     id: 'ai-workflow-exploration',
     name: 'AI Workflow Exploration',
-    description: 'Exploration area: exploring AI workflows. No documentation added yet.',
-    descriptionId: 'Area eksplorasi: mengeksplorasi alur kerja AI. Dokumentasi belum ditambahkan.',
+    description: 'Exploration area: exploring AI workflows.',
+    descriptionId: 'Area eksplorasi: mengeksplorasi alur kerja AI.',
     tools: ['AI Workflows'],
     placeholderLabel: 'Documentation coming soon.',
     placeholderLabelId: 'Dokumentasi menyusul.',
@@ -33,8 +33,8 @@ export const projects: ProjectItem[] = [
   {
     id: 'computer-technology',
     name: 'Computer Technology',
-    description: 'Exploration area: learning computer technology. No documentation added yet.',
-    descriptionId: 'Area eksplorasi: mempelajari teknologi komputer. Dokumentasi belum ditambahkan.',
+    description: 'Exploration area: learning computer technology.',
+    descriptionId: 'Area eksplorasi: mempelajari teknologi komputer.',
     tools: ['Computer Skills'],
     placeholderLabel: 'Documentation coming soon.',
     placeholderLabelId: 'Dokumentasi menyusul.',
