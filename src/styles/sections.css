@@ -334,8 +334,8 @@
   gap: clamp(24px, 4vw, 44px);
   align-items: start;
 }
-.about-grid { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); align-items: start; }
-.about-grid .ph-portrait { max-width: 340px; width: 100%; }
+.about-grid { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); align-items: start; }
+.about-grid .ph-portrait { max-width: 360px; width: 100%; }
 .cards-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -668,13 +668,13 @@
 /* 01 Hero intro paragraph */
 .hero-intro { color: var(--body-on-dark); max-width: 52ch; margin-bottom: 18px; }
 
-/* 02 About: portrait kept compact; summary strip under both columns */
+/* 02 About: compact portrait left, bio right, summary full width below */
 .about-grid { align-items: start; }
-.about-grid .ph-portrait { height: auto; max-width: 340px; width: 100%; }
+.about-grid .ph-portrait { height: auto; max-width: 360px; width: 100%; align-self: start; }
 .profile-summary {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px 24px;
   list-style: none;
   margin: 0;
@@ -686,14 +686,13 @@
   color: var(--body-on-light);
   font-size: 0.92rem;
 }
-.profile-summary li { margin: 0; }
+.profile-summary li { margin: 0; min-width: 0; }
 
 /* 03 Education: keep the timeline at a readable measure */
 .timeline { max-width: 800px; }
 
-/* 05 Experience: story and gallery share one row height;
-   gallery is a mosaic - one wide image over two smaller ones */
-.experience-grid { align-items: stretch; }
+/* 05 Experience: story and gallery balanced */
+.experience-grid { align-items: start; }
 .experience-story { display: flex; flex-direction: column; }
 .experience-story .experience-label {
   font-family: var(--font-body);
@@ -704,30 +703,30 @@
   color: var(--color-gold);
   margin-bottom: 12px;
 }
-.experience-story .check-list { flex: 1; align-content: space-between; }
+.experience-story .check-list { margin-top: 8px; }
 .gallery {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1.35fr 1fr;
-  height: 100%;
+  grid-template-rows: auto auto;
+  gap: 14px;
+  align-content: start;
 }
-.gallery .ph-card { min-height: 0; }
-.gallery .ph-card:first-child { grid-column: 1 / -1; }
-.gallery .ph { aspect-ratio: auto; height: 100%; min-height: 150px; }
+.gallery .ph-card { min-height: 160px; }
+.gallery .ph-card:first-child { grid-column: 1 / -1; min-height: 240px; }
+.gallery .ph { aspect-ratio: auto; height: 100%; min-height: 160px; }
 
-/* 06 Skills: three cards stretch to one height, items spread evenly */
-.skill-card { display: flex; flex-direction: column; }
+/* 06 Skills: equal card heights, lists start aligned */
+.skill-card { display: flex; flex-direction: column; height: 100%; }
 .skill-card .check-list {
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 0;
   margin-top: 0;
 }
 .skill-card .check-list li { color: var(--body-on-light); }
-/* Title zone same height on every card, so item lists start aligned */
-.skill-card h3 { min-height: 2.32em; }
+.skill-card h3 { min-height: 2.6em; display: flex; align-items: flex-end; }
 
 /* 07 Technology: 2x2 grid (no orphan card), chip row and demo
    button pinned to the card bottom at the same height */
