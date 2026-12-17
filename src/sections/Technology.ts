@@ -12,8 +12,8 @@ export function renderTechnology(): string {
         num: '07',
         title: 'Exploring the Future of Technology.',
         titleId: 'Menjelajahi Masa Depan Teknologi.',
-        sub: 'Areas I explore through AI agents, AI workflows, digital creativity, and computer technology. Project documentation will be added as work is completed and documented.',
-        subId: 'Bidang yang saya jelajahi melalui AI agent, alur kerja AI, kreativitas digital, dan teknologi komputer. Dokumentasi proyek akan ditambahkan setelah karya selesai dan terdokumentasi.',
+        sub: 'Areas I explore through AI agents, AI workflows, digital creativity, and computer technology. Documentation will be added as work is completed and documented.',
+        subId: 'Bidang yang saya jelajahi melalui AI agent, alur kerja AI, kreativitas digital, dan teknologi komputer. Dokumentasi akan ditambahkan setelah karya selesai dan terdokumentasi.',
       })}
       <div class="cards-3">
 ${cards}
